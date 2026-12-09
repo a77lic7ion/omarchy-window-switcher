@@ -559,6 +559,7 @@ BarWidget {
               font.family: Style.font.family
               font.pixelSize: Style.font.caption
               elide: Text.ElideRight
+              textFormat: Text.PlainText
             }
 
             Grid {
