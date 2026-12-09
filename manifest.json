@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "id": "shaun.window-switcher",
+  "name": "Window Switcher",
+  "version": "1.0.0",
+  "author": "Shaun",
+  "license": "MIT",
+  "description": "A bar button that opens a centered overview of open windows and desktops on hover.",
+  "kinds": [
+    "bar-widget"
+  ],
+  "entryPoints": {
+    "barWidget": "BarWidget.qml"
+  },
+  "barWidget": {
+    "displayName": "Window Switcher",
+    "description": "Hover for an Alt+Tab-style overview of open windows and desktops.",
+    "category": "Windows",
+    "allowMultiple": false,
+    "defaultSection": "center"
+  }
+}
